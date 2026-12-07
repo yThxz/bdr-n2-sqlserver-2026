@@ -28,7 +28,7 @@ O esquema foi modelado do DER até a **3ª Forma Normal (3FN)**, resultando em *
 ### Modelo Relacional
 ![Modelo Relacional](diagramas/modelo_relacional.png)
 
-### Apresentação e explicação do projeto
+### Apresentação e explicação do projeto (YouTube)
 [![Apresentação do Banco Estética Automotiva](https://img.youtube.com/vi/M7qurevXGrc/maxresdefault.jpg)](https://www.youtube.com/watch?v=M7qurevXGrc)
 
 ## Organização do repositório
